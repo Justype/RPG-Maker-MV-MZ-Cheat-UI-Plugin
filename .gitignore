@@ -1,2 +1,14 @@
 .idea/
 venv/
+.history
+deploy/output
+mv-*.tar.gz
+mz-*.tar.gz
+mv-*.tar.xz
+mz-*.tar.xz
+cheat-version-description.json
+node_modules/
+cheat-engine/www/cheat/version.js
+cheat-engine/www/cheat/libs/shiki.bundle.mjs
+.history
+.vscode
